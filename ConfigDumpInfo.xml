@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Configuration.Конфигурация" id="4660cf06-c611-4b39-9836-906b8674054e" configVersion="f732e7ffa63b044cb42c4252f7e4512b00000000"/>
+		<Metadata name="DataProcessor.Обработка1" id="ee64b200-f247-47b7-9ae0-914ae933dd50" configVersion="a4b6f2e8f8218a47b9faa2573c45ca8400000000">
+			<Metadata name="DataProcessor.Обработка1.Attribute.Сумма" id="44a18368-1523-44c1-92c3-7157c76b6703"/>
+			<Metadata name="DataProcessor.Обработка1.Attribute.КоличествоЭлементов" id="5f96b29a-08c7-4fee-a50e-6c5a7f41f5bc"/>
+			<Metadata name="DataProcessor.Обработка1.Attribute.МинимальноеЗначение" id="a30b655d-33cf-4b4c-88ff-7ed0ce1ff8a2"/>
+			<Metadata name="DataProcessor.Обработка1.Attribute.СреднееЗначение" id="a897ec97-bc85-41c3-beb9-c60fd5bcd9a1"/>
+			<Metadata name="DataProcessor.Обработка1.Attribute.МаксимальноеЗначение" id="befd243a-4afd-4015-8192-787a2022dbc1"/>
+		</Metadata>
+		<Metadata name="DataProcessor.Обработка1.Form.Форма" id="a0284bd0-e87e-41b1-9e42-6dcda90f4cfe" configVersion="6470335464b6414fa50fa1c12895884a00000000"/>
+		<Metadata name="DataProcessor.Обработка1.Form.Форма.Form" id="a0284bd0-e87e-41b1-9e42-6dcda90f4cfe.0" configVersion="66414e2c1769d445a49d10e4d483ff3c00000000"/>
+		<Metadata name="Language.Русский" id="ea836cba-9e6c-4499-8c50-85eaaa722de8" configVersion="62037c68f65d7b4683089e93b1cb716300000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
